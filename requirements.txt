@@ -1,0 +1,7 @@
+langchain_community
+langchain_openai
+langgraph
+pypdf
+faiss-cpu
+langchain-tavily
+dotenv
